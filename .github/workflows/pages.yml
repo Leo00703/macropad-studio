@@ -34,7 +34,7 @@ jobs:
           mkdir _site
           cp -R app/fonts app/modules app/profiles app/live.html app/live.css app/live.js app/protocol.js _site/
           printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=live.html"><link rel="canonical" href="live.html"><a href="live.html">Macropad Studio</a>\n' > _site/index.html
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
       - id: deployment
